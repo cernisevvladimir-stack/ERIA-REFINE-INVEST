@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERIA - Живей на следващото ниво | Refine Invest</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #c0392b;
+            --light: #f4f7f6;
+            --text: #333;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; color: var(--text); line-height: 1.6; }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('IMAGE_URL_HERO'); /* Заменете с главната снимка */
+            background-size: cover; background-position: center; height: 80vh;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            color: white; text-align: center; padding: 20px;
+        }
+        .hero h1 { font-size: 4rem; margin-bottom: 10px; letter-spacing: 5px; }
+        .hero p { font-size: 1.5rem; max-width: 800px; }
+
+        /* Navigation / Contact Bar */
+        .contact-bar { background: var(--primary); color: white; padding: 10px 0; text-align: center; position: sticky; top: 0; z-index: 1000; }
+        .contact-bar a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+
+        /* Sections */
+        .container { max-width: 1100px; margin: auto; padding: 60px 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        
+        h2 { text-align: center; color: var(--primary); font-size: 2.5rem; margin-bottom: 40px; }
+        .card { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+
+        /* Pricing Table */
+        .pricing-section { background: var(--light); }
+        .price-item { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px dashed #ccc; }
+        .highlight { color: var(--accent); font-weight: bold; font-size: 1.2rem; }
+
+        /* Payment Scheme */
+        .scheme-list { list-style: none; padding: 0; }
+        .scheme-list li { padding: 10px 0; display: flex; align-items: center; }
+        .scheme-list li i { color: #27ae60; margin-right: 10px; }
+
+        footer { background: var(--primary); color: white; text-align: center; padding: 40px 20px; }
+        .insta-link { color: #e1306c; font-size: 1.5rem; text-decoration: none; }
+
+        @media (max-width: 768px) { .hero h1 { font-size: 2.5rem; } }
+    </style>
+</head>
+<body>
+
+    <div class="contact-bar">
+        <a href="tel:+359897248984"><i class="fas fa-phone"></i> +359 89 724 8984</a>
+        <a href="mailto:invest.refine@gmail.com"><i class="fas fa-envelope"></i> invest.refine@gmail.com</a>
+    </div>
+
+    <section class="hero">
+        <h1>ERIA</h1>
+        <p>Живей на следващото ниво. Мястото, където модерният начин на живот среща природата и спокойствието.</p>
+    </section>
+
+    <section class="container">
+        <h2>За Проекта</h2>
+        <div class="grid">
+            <div>
+                <p><strong>ERIA</strong> е нова концепция за жилищен комплекс, съчетаваща съвременен дизайн, богато озеленяване и допълнителни удобства.</p>
+                <ul>
+                    <li>208 апартамента в 16-етажни сгради</li>
+                    <li>9 търговски обекта (супермаркет, ресторант, кафе)</li>
+                    <li>242 подземни паркоместа</li>
+                    <li>40% озеленяване и панорамна тераса на покрива</li>
+                </ul>
+            </div>
+            <img src="IMAGE_URL_PROJECT" alt="ERIA Building" style="width:100%; border-radius: 8px;">
+        </div>
+    </section>
+
+    <section class="pricing-section">
+        <div class="container">
+            <h2>Цени и Наличност</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Апартаменти</h3>
+                    <p>Цените започват от:</p>
+                    <div class="highlight">2 000 евро/кв.м с ДДС</div>
+                    <hr>
+                    <div class="price-item"><span>Подземни паркоместа</span> <span>от 26 000 €</span></div>
+                    <div class="price-item"><span>Двойни паркоместа</span> <span>42 000 €</span></div>
+                    <div class="price-item"><span>Складове</span> <span>6 000 €</span></div>
+                    <p><small>*Всички цени са с ДДС.</small></p>
+                </div>
+
+                <div class="card">
+                    <h3>Схема на плащане</h3>
+                    <ul class="scheme-list">
+                        <li><i class="fas fa-check-circle"></i> 20% на Предварителен договор</li>
+                        <li><i class="fas fa-check-circle"></i> 30% на Акт 14</li>
+                        <li><i class="fas fa-check-circle"></i> 20% на Инсталации и дограма</li>
+                        <li><i class="fas fa-check-circle"></i> 20% на Акт 15</li>
+                        <li><i class="fas fa-check-circle"></i> 10% на Акт 16</li>
+                    </ul>
+                    <p style="font-style: italic; font-size: 0.9rem;">
+                        Проектът е финансиран от БАКБ. Възможност за ипотечен кредит от Акт 14.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="location">
+        <h2>Локация</h2>
+        <p style="text-align: center;">София, кв. Овча Купел 1. Само на 4 минути от метростанции "Овча Купел" и "Мизия/НБУ".</p>
+        </section>
+
+    <footer>
+        <h3>Refine Invest</h3>
+        <p>Вашият партньор в избора на нов дом.</p>
+        <p><i class="fas fa-phone"></i> +359 89 724 8984</p>
+        <p><i class="fas fa-envelope"></i> invest.refine@gmail.com</p>
+        <a href="https://instagram.com/refine.invest" class="insta-link"><i class="fab fa-instagram"></i> refine.invest</a>
+        <br><br>
+        <p>&copy; 2024 Всички права запазени.</p>
+    </footer>
+
+</body>
+</html>
